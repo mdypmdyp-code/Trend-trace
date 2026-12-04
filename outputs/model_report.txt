@@ -1,0 +1,99 @@
+============================================================
+TrendTrace — ML Model Report
+============================================================
+
+[1] Loaded dataset: 5000 rows x 11 columns
+
+[2] Feature Engineering
+  New features: Year, Month, DayOfWeek, Quarter, Engagement_Rate, Virality
+
+[3] Encoding Categorical Features
+  Encoded: Platform -> Platform_enc  (4 classes)
+  Encoded: Hashtag -> Hashtag_enc  (10 classes)
+  Encoded: Content_Type -> Content_Type_enc  (6 classes)
+  Encoded: Region -> Region_enc  (8 classes)
+
+[4] Preparing Feature Matrix
+  Target classes: ['High', 'Low', 'Medium']
+  Feature count : 13
+
+  Train samples : 4000
+  Test  samples : 1000
+
+[5] Training Models
+
+  Training: Random Forest
+    Test Accuracy     : 0.3400 (34.00%)
+    5-Fold CV Mean    : 0.3242 (+/- 0.0109)
+
+  Training: Logistic Regression
+    Test Accuracy     : 0.3230 (32.30%)
+    5-Fold CV Mean    : 0.3224 (+/- 0.0159)
+
+  Training: Gradient Boosting
+    Test Accuracy     : 0.3450 (34.50%)
+    5-Fold CV Mean    : 0.3388 (+/- 0.0173)
+
+[6] Generating Model Comparison Chart
+  [saved] 14_model_comparison.png
+
+[7] Best Model: Gradient Boosting  (Accuracy: 34.50%)
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.34      0.36      0.35       335
+         Low       0.34      0.38      0.35       346
+      Medium       0.36      0.30      0.33       319
+
+    accuracy                           0.34      1000
+   macro avg       0.35      0.34      0.34      1000
+weighted avg       0.35      0.34      0.34      1000
+
+  [saved] 15_confusion_matrix.png
+  [saved] 16_feature_importance.png
+
+[8] TrendScore Computation
+
+  Hashtag TrendScore Rankings:
+  #1  #Fitness         TrendScore=0.8434  High%=29.3%  Posts=536
+  #2  #Education       TrendScore=0.7420  High%=33.7%  Posts=525
+  #3  #Music           TrendScore=0.6463  High%=37.1%  Posts=493
+  #4  #Gaming          TrendScore=0.5104  High%=34.7%  Posts=479
+  #5  #Tech            TrendScore=0.4420  High%=30.5%  Posts=491
+  #6  #Viral           TrendScore=0.4017  High%=34.7%  Posts=481
+  #7  #Dance           TrendScore=0.3795  High%=35.3%  Posts=496
+  #8  #Fashion         TrendScore=0.3711  High%=33.5%  Posts=487
+  #9  #Comedy          TrendScore=0.3686  High%=35.2%  Posts=505
+  #10  #Challenge       TrendScore=0.3667  High%=31.0%  Posts=507
+
+  Platform TrendScore Rankings:
+    YouTube       TrendScore=0.7000
+    TikTok        TrendScore=0.6918
+    Twitter       TrendScore=0.4170
+    Instagram     TrendScore=0.2342
+
+  Region TrendScore Rankings:
+    USA           TrendScore=0.7293
+    Brazil        TrendScore=0.6443
+    UK            TrendScore=0.5612
+    Japan         TrendScore=0.5000
+    Canada        TrendScore=0.4317
+    Australia     TrendScore=0.4034
+    Germany       TrendScore=0.3641
+    India         TrendScore=0.3558
+  [saved] 17_trendscore_ranking.png
+
+  TrendScore table saved to: outputs/trend_scores.csv
+
+============================================================
+FINAL SUMMARY
+============================================================
+  Best Model          : Gradient Boosting
+  Best Accuracy       : 34.50%
+  Top Trending Hashtag: #Fitness  (TrendScore=0.8434)
+  Top Platform        : YouTube  (TrendScore=0.7000)
+  Top Region          : USA  (TrendScore=0.7293)
+
+All outputs saved to: outputs/
+============================================================

@@ -1,0 +1,112 @@
+============================================================
+TrendTrace — Automated EDA Report
+============================================================
+
+[1] Dataset loaded: 5000 rows x 11 columns
+    Columns: ['Post_ID', 'Post_Date', 'Platform', 'Hashtag', 'Content_Type', 'Region', 'Views', 'Likes', 'Shares', 'Comments', 'Engagement_Level']
+
+[2] Data Quality Check
+    Missing values:
+Post_ID             0
+Post_Date           0
+Platform            0
+Hashtag             0
+Content_Type        0
+Region              0
+Views               0
+Likes               0
+Shares              0
+Comments            0
+Engagement_Level    0
+    Duplicate rows: 0
+    Date range: 2022-01-01 to 2023-12-30
+
+[3] Descriptive Statistics (Numerical Columns)
+              Views          Likes        Shares      Comments
+count  5.000000e+03    5000.000000   5000.000000   5000.000000
+mean   2.494066e+06  251475.029800  50519.562000  24888.393800
+std    1.459490e+06  144349.583384  29066.362671  14284.504319
+min    1.266000e+03     490.000000     52.000000     18.000000
+25%    1.186207e+06  126892.250000  25029.000000  12305.250000
+50%    2.497373e+06  249443.000000  50839.500000  25004.000000
+75%    3.759781e+06  373970.750000  75774.250000  37072.750000
+max    4.999430e+06  499922.000000  99978.000000  49993.000000
+
+[4] Categorical Columns Value Counts
+
+  Platform:
+Platform
+YouTube      1324
+TikTok       1260
+Instagram    1212
+Twitter      1204
+
+  Hashtag:
+Hashtag
+#Fitness      536
+#Education    525
+#Challenge    507
+#Comedy       505
+#Dance        496
+#Music        493
+#Tech         491
+#Fashion      487
+#Viral        481
+#Gaming       479
+
+  Content_Type:
+Content_Type
+Live Stream    855
+Post           853
+Reel           841
+Tweet          836
+Video          828
+Shorts         787
+
+  Region:
+Region
+USA          677
+Canada       658
+UK           647
+Brazil       641
+India        617
+Australia    602
+Japan        592
+Germany      566
+
+  Engagement_Level:
+Engagement_Level
+Low       1729
+High      1673
+Medium    1598
+
+[5] Generating Plots...
+  [saved] 01_engagement_level_distribution.png
+  [saved] 02_platform_distribution.png
+  [saved] 03_hashtag_frequency.png
+  [saved] 04_content_type_distribution.png
+  [saved] 05_region_distribution.png
+  [saved] 06_views_by_platform.png
+  [saved] 07_likes_by_hashtag.png
+  [saved] 08_shares_by_content_type.png
+  [saved] 09_engagement_by_region.png
+  [saved] 10_correlation_heatmap.png
+  [saved] 11_monthly_trend.png
+  [saved] 12_yearly_trend.png
+  [saved] 13_top_trending_hashtags.png
+
+============================================================
+KEY INSIGHTS SUMMARY
+============================================================
+  Platform with highest avg views  : YouTube
+  Top trending hashtag (TrendScore): #Fitness
+  Region with highest engagement   : USA
+  Content type with most shares    : Tweet
+  Posts with High engagement       : 33.5%
+  Total posts analyzed             : 5000
+  Unique hashtags                  : 10
+  Unique regions                   : 8
+
+============================================================
+All plots saved to: outputs/
+============================================================
